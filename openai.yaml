@@ -1,0 +1,7 @@
+interface:
+  display_name: "剧本转专业分镜"
+  short_description: "把指定专业剧本文件或目录轻量转换为专业分镜脚本原稿"
+  default_prompt: "请使用 seedance-storyboard。输入：<专业剧本文件或目录>；输出目录：<目标目录>。只生成专业分镜脚本原稿，不创建项目结构、不写交接卡、不生成 Prompt。"
+
+policy:
+  allow_implicit_invocation: true
